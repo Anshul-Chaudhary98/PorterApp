@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Porter Demo</string>
+    <string name="welcome_message">Welcome to Porter</string>
+    <string name="tagline">Fast, Reliable Delivery</string>
+</resources>
